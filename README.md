@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ShivaniSawargave/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Depth-First Search
 |  |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ShivaniSawargave/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
@@ -290,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -298,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Database
 |  |
 | ------- |
