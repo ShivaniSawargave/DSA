@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -305,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
+| [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
