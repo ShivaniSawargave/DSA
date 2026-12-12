@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ShivaniSawargave/DSA/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/ShivaniSawargave/DSA/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/ShivaniSawargave/DSA/tree/master/0268-missing-number) |
+| [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/ShivaniSawargave/DSA/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ShivaniSawargave/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ShivaniSawargave/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ShivaniSawargave/DSA/tree/master/3882-minimum-xor-path-in-a-grid) |
