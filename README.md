@@ -379,12 +379,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/ShivaniSawargave/DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/ShivaniSawargave/DSA/tree/master/0402-remove-k-digits) |
+| [0901-online-stock-span](https://github.com/ShivaniSawargave/DSA/tree/master/0901-online-stock-span) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShivaniSawargave/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/ShivaniSawargave/DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/ShivaniSawargave/DSA/tree/master/0402-remove-k-digits) |
+| [0901-online-stock-span](https://github.com/ShivaniSawargave/DSA/tree/master/0901-online-stock-span) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/ShivaniSawargave/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/ShivaniSawargave/DSA/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/ShivaniSawargave/DSA/tree/master/0933-number-of-recent-calls) |
 ## Backtracking
 |  |
@@ -464,5 +467,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/ShivaniSawargave/DSA/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/ShivaniSawargave/DSA/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
