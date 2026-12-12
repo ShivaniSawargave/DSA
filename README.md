@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/ShivaniSawargave/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0233-number-of-digit-one](https://github.com/ShivaniSawargave/DSA/tree/master/0233-number-of-digit-one) |
+| [0338-counting-bits](https://github.com/ShivaniSawargave/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/ShivaniSawargave/DSA/tree/master/0435-non-overlapping-intervals) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ShivaniSawargave/DSA/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/ShivaniSawargave/DSA/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/ShivaniSawargave/DSA/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/ShivaniSawargave/DSA/tree/master/0338-counting-bits) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/ShivaniSawargave/DSA/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ShivaniSawargave/DSA/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ShivaniSawargave/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
