@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/ShivaniSawargave/DSA/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/ShivaniSawargave/DSA/tree/master/0875-koko-eating-bananas) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ShivaniSawargave/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0994-rotting-oranges](https://github.com/ShivaniSawargave/DSA/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShivaniSawargave/DSA/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/ShivaniSawargave/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1268-search-suggestions-system](https://github.com/ShivaniSawargave/DSA/tree/master/1268-search-suggestions-system) |
@@ -344,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/ShivaniSawargave/DSA/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/ShivaniSawargave/DSA/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/ShivaniSawargave/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
@@ -471,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/ShivaniSawargave/DSA/tree/master/0994-rotting-oranges) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/ShivaniSawargave/DSA/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/ShivaniSawargave/DSA/tree/master/2352-equal-row-and-column-pairs) |
 | [3665-twisted-mirror-path-count](https://github.com/ShivaniSawargave/DSA/tree/master/3665-twisted-mirror-path-count) |
