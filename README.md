@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/ShivaniSawargave/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ShivaniSawargave/DSA/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ShivaniSawargave/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0216-combination-sum-iii](https://github.com/ShivaniSawargave/DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/ShivaniSawargave/DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/ShivaniSawargave/DSA/tree/master/0228-summary-ranges) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/ShivaniSawargave/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0047-permutations-ii) |
+| [0216-combination-sum-iii](https://github.com/ShivaniSawargave/DSA/tree/master/0216-combination-sum-iii) |
 ## Euclidean Algorithm
 |  |
 | ------- |
