@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/ShivaniSawargave/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ShivaniSawargave/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0790-domino-and-tromino-tiling](https://github.com/ShivaniSawargave/DSA/tree/master/0790-domino-and-tromino-tiling) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/ShivaniSawargave/DSA/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3665-twisted-mirror-path-count](https://github.com/ShivaniSawargave/DSA/tree/master/3665-twisted-mirror-path-count) |
