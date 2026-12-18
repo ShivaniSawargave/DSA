@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/ShivaniSawargave/DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ShivaniSawargave/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0334-increasing-triplet-subsequence) |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/ShivaniSawargave/DSA/tree/master/0414-third-maximum-number) |
 | [0435-non-overlapping-intervals](https://github.com/ShivaniSawargave/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ShivaniSawargave/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/ShivaniSawargave/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/ShivaniSawargave/DSA/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [0402-remove-k-digits](https://github.com/ShivaniSawargave/DSA/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/ShivaniSawargave/DSA/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/ShivaniSawargave/DSA/tree/master/0415-add-strings) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/ShivaniSawargave/DSA/tree/master/0437-path-sum-iii) |
 | [0841-keys-and-rooms](https://github.com/ShivaniSawargave/DSA/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/ShivaniSawargave/DSA/tree/master/0872-leaf-similar-trees) |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/ShivaniSawargave/DSA/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/ShivaniSawargave/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0226-invert-binary-tree) |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/ShivaniSawargave/DSA/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/ShivaniSawargave/DSA/tree/master/0994-rotting-oranges) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/ShivaniSawargave/DSA/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -503,11 +507,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/ShivaniSawargave/DSA/tree/master/0841-keys-and-rooms) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ShivaniSawargave/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ShivaniSawargave/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Longest Increasing Subsequence
 |  |
@@ -543,4 +549,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
+## Union-Find
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/ShivaniSawargave/DSA/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
