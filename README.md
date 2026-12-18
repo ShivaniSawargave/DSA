@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/ShivaniSawargave/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ShivaniSawargave/DSA/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/ShivaniSawargave/DSA/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/ShivaniSawargave/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0233-number-of-digit-one](https://github.com/ShivaniSawargave/DSA/tree/master/0233-number-of-digit-one) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShivaniSawargave/DSA/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/ShivaniSawargave/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0233-number-of-digit-one](https://github.com/ShivaniSawargave/DSA/tree/master/0233-number-of-digit-one) |
@@ -537,4 +539,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2336-smallest-number-in-infinite-set](https://github.com/ShivaniSawargave/DSA/tree/master/2336-smallest-number-in-infinite-set) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
