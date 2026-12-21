@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/ShivaniSawargave/DSA/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/ShivaniSawargave/DSA/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/ShivaniSawargave/DSA/tree/master/0169-majority-element) |
+| [0198-house-robber](https://github.com/ShivaniSawargave/DSA/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ShivaniSawargave/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0216-combination-sum-iii](https://github.com/ShivaniSawargave/DSA/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/ShivaniSawargave/DSA/tree/master/0217-contains-duplicate) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
 | [0118-pascals-triangle](https://github.com/ShivaniSawargave/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0198-house-robber](https://github.com/ShivaniSawargave/DSA/tree/master/0198-house-robber) |
 | [0233-number-of-digit-one](https://github.com/ShivaniSawargave/DSA/tree/master/0233-number-of-digit-one) |
 | [0338-counting-bits](https://github.com/ShivaniSawargave/DSA/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0392-is-subsequence) |
