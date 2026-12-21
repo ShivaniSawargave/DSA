@@ -1,10 +1,11 @@
+
 class Solution:
-    def findDisappearedNumbers(self, nums: List[int]) -> List[int]:
-        ans = []
-        s = set(nums)
+    def findDisappearedNumbers(self, nums: list[int]) -> list[int]:
+        seen = set(nums)
+        res = []
 
         for i in range(1, len(nums) + 1):
-            if i not in s:
-                ans.append(i)
+            if i not in seen:
+                res.append(i)
 
-        return ans
+        return res
