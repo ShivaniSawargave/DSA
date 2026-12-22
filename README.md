@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShivaniSawargave/DSA/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/ShivaniSawargave/DSA/tree/master/0062-unique-paths) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/ShivaniSawargave/DSA/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ShivaniSawargave/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0151-reverse-words-in-a-string](https://github.com/ShivaniSawargave/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0171-excel-sheet-column-number](https://github.com/ShivaniSawargave/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShivaniSawargave/DSA/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShivaniSawargave/DSA/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/ShivaniSawargave/DSA/tree/master/0135-candy) |
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ShivaniSawargave/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0203-remove-linked-list-elements](https://github.com/ShivaniSawargave/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/ShivaniSawargave/DSA/tree/master/0206-reverse-linked-list) |
 | [0233-number-of-digit-one](https://github.com/ShivaniSawargave/DSA/tree/master/0233-number-of-digit-one) |
