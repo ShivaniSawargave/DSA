@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/ShivaniSawargave/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/ShivaniSawargave/DSA/tree/master/0645-set-mismatch) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/ShivaniSawargave/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0682-baseball-game](https://github.com/ShivaniSawargave/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/ShivaniSawargave/DSA/tree/master/0704-binary-search) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/ShivaniSawargave/DSA/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/ShivaniSawargave/DSA/tree/master/0717-1-bit-and-2-bit-characters) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0415-add-strings](https://github.com/ShivaniSawargave/DSA/tree/master/0415-add-strings) |
 | [0566-reshape-the-matrix](https://github.com/ShivaniSawargave/DSA/tree/master/0566-reshape-the-matrix) |
+| [0682-baseball-game](https://github.com/ShivaniSawargave/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/ShivaniSawargave/DSA/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/ShivaniSawargave/DSA/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/ShivaniSawargave/DSA/tree/master/2390-removing-stars-from-a-string) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0394-decode-string](https://github.com/ShivaniSawargave/DSA/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/ShivaniSawargave/DSA/tree/master/0402-remove-k-digits) |
+| [0682-baseball-game](https://github.com/ShivaniSawargave/DSA/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/ShivaniSawargave/DSA/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/ShivaniSawargave/DSA/tree/master/0901-online-stock-span) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShivaniSawargave/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
