@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/ShivaniSawargave/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/ShivaniSawargave/DSA/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/ShivaniSawargave/DSA/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/ShivaniSawargave/DSA/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/ShivaniSawargave/DSA/tree/master/0057-insert-interval) |
@@ -546,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0046-permutations](https://github.com/ShivaniSawargave/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/ShivaniSawargave/DSA/tree/master/0051-n-queens) |
 | [0216-combination-sum-iii](https://github.com/ShivaniSawargave/DSA/tree/master/0216-combination-sum-iii) |
 ## Euclidean Algorithm
 |  |
@@ -673,4 +675,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ShivaniSawargave/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/ShivaniSawargave/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
