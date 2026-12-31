@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShivaniSawargave/DSA/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/ShivaniSawargave/DSA/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ShivaniSawargave/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ShivaniSawargave/DSA/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ShivaniSawargave/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ShivaniSawargave/DSA/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/ShivaniSawargave/DSA/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/ShivaniSawargave/DSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/ShivaniSawargave/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/ShivaniSawargave/DSA/tree/master/0051-n-queens) |
@@ -585,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0463-island-perimeter](https://github.com/ShivaniSawargave/DSA/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/ShivaniSawargave/DSA/tree/master/0566-reshape-the-matrix) |
 | [0994-rotting-oranges](https://github.com/ShivaniSawargave/DSA/tree/master/0994-rotting-oranges) |
@@ -684,6 +688,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/ShivaniSawargave/DSA/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
