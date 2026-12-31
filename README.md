@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0010-regular-expression-matching) |
 | [0042-trapping-rain-water](https://github.com/ShivaniSawargave/DSA/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0045-jump-game-ii) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/ShivaniSawargave/DSA/tree/master/0008-string-to-integer-atoi) |
+| [0010-regular-expression-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0010-regular-expression-matching) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ShivaniSawargave/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/ShivaniSawargave/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0044-wildcard-matching](https://github.com/ShivaniSawargave/DSA/tree/master/0044-wildcard-matching) |
 | [0203-remove-linked-list-elements](https://github.com/ShivaniSawargave/DSA/tree/master/0203-remove-linked-list-elements) |
