@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/ShivaniSawargave/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ShivaniSawargave/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/ShivaniSawargave/DSA/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/ShivaniSawargave/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ShivaniSawargave/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ShivaniSawargave/DSA/tree/master/0042-trapping-rain-water) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShivaniSawargave/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/ShivaniSawargave/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0036-valid-sudoku](https://github.com/ShivaniSawargave/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ShivaniSawargave/DSA/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/ShivaniSawargave/DSA/tree/master/0169-majority-element) |
@@ -591,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ShivaniSawargave/DSA/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0463-island-perimeter](https://github.com/ShivaniSawargave/DSA/tree/master/0463-island-perimeter) |
 | [0566-reshape-the-matrix](https://github.com/ShivaniSawargave/DSA/tree/master/0566-reshape-the-matrix) |
