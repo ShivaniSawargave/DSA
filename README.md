@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShivaniSawargave/DSA/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/ShivaniSawargave/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/ShivaniSawargave/DSA/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/ShivaniSawargave/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/ShivaniSawargave/DSA/tree/master/0041-first-missing-positive) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/ShivaniSawargave/DSA/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/ShivaniSawargave/DSA/tree/master/0047-permutations-ii) |
 | [0056-merge-intervals](https://github.com/ShivaniSawargave/DSA/tree/master/0056-merge-intervals) |
 | [0169-majority-element](https://github.com/ShivaniSawargave/DSA/tree/master/0169-majority-element) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShivaniSawargave/DSA/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/ShivaniSawargave/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/ShivaniSawargave/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/ShivaniSawargave/DSA/tree/master/0042-trapping-rain-water) |
 | [0151-reverse-words-in-a-string](https://github.com/ShivaniSawargave/DSA/tree/master/0151-reverse-words-in-a-string) |
